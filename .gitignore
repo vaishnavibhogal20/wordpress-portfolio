@@ -1,0 +1,14 @@
+# WordPress sensitive files
+wp-config.php
+
+# XAMPP specific
+.htaccess
+
+# Uploads folder (too large)
+wp-content/uploads/
+
+# Cache files
+wp-content/cache/
+
+# Error logs
+*.log
